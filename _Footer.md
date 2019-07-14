@@ -1,0 +1,1 @@
+This is a C++ bot that starts a Battle Royale War
